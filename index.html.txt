@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<title>Profilo - Søren Aabye Kierkegaard</title>
+<style>
+    body { margin:0; font-family: Arial, sans-serif; background:#f0f2f5; }
+    .cover {
+        width:100%;
+        height:250px;
+        background:url('COPERTINA_DA_INSERIRE') center/cover no-repeat;
+        position:relative;
+    }
+    .profile-pic {
+        width:150px; height:150px;
+        border-radius:50%;
+        border:4px solid white;
+        position:absolute; bottom:-75px; left:40px;
+        background:url('FOTO_PROFILO_DA_INSERIRE') center/cover no-repeat;
+    }
+    .content { padding: 100px 20px 20px; max-width:900px; margin:auto; }
+    .name { font-size:28px; font-weight:bold; }
+    .bio { color:#555; margin-top:5px; }
+    .section-title { font-size:20px; margin-top:20px; margin-bottom:10px; font-weight:bold; }
+    .card {
+        background:white; padding:20px; border-radius:8px;
+        margin-bottom:20px; box-shadow:0 2px 4px rgba(0,0,0,0.1);
+    }
+</style>
+</head>
+<body>
+
+<div class="cover">
+    <div class="profile-pic"></div>
+</div>
+
+<div class="content">
+
+    <div class="name">Søren Aabye Kierkegaard</div>
+    <div class="bio">Filosofo pessimista</div>
+
+    <div class="section-title">Informazioni</div>
+    <div class="card">
+        <p>📍 Copenhagen, Danimarca</p>
+        <p>📚 Corrente: Esistenzialismo cristiano</p>
+        <p>📝 Interesse: Disperazione, angoscia, scelta individuale</p>
+    </div>
+
+    <div class="section-title">Post</div>
+    <div class="card">
+        <strong>Søren Aabye Kierkegaard</strong><br>
+        <small>1 ora fa</small>
+        <p>«L’angoscia è il vertiginoso sentimento della libertà.»</p>
+    </div>
+
+    <div class="card">
+        <strong>Søren Aabye Kierkegaard</strong><br>
+        <small>Ieri</small>
+        <p>«La vita può essere capita solo all’indietro, ma va vissuta in avanti.»</p>
+    </div>
+
+</div>
+
+</body>
+</html>
